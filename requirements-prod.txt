@@ -1,0 +1,6 @@
+Django
+python-dotenv
+mysqlclient
+gunicorn
+django-crispy-forms
+crispy-bootstrap5
